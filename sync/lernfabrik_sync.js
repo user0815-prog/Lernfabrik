@@ -27,7 +27,9 @@ const fs = require("fs");
 const FACH_KEYS = {
   physik: "physik", erdkunde: "erdkunde", deutsch: "deutsch",
   geschichte: "geschichte", politik: "politik", kunst: "kunst",
-  chemie: "chemie", mathe: "mathe", musik: "musik",
+  chemie: "chemie", biologie: "biologie", englisch: "englisch",
+  franz: "franz", mathe: "mathe", musik: "musik",
+  sport: "sport", wn: "wn",
 };
 
 function fail(msg) { console.error("FEHLER: " + msg); process.exit(1); }
